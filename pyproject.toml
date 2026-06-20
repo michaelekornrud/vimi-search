@@ -1,0 +1,26 @@
+[project]
+name = "vimi-search"
+version = "0.1.0"
+description = "Local semantic search / RAG across any project folder"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=0.5",
+    "sentence-transformers>=3.0",
+    "rich>=13.0",
+    "watchdog>=4.0",
+    "fastapi>=0.110",
+    "uvicorn>=0.29",
+    "rank-bm25>=0.2",
+    "mcp[cli]>=1.0",
+]
+
+[project.scripts]
+vimi = "vimi_search.cli:main"
+vimi-mcp = "vimi_search.mcp_server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vimi_search"]

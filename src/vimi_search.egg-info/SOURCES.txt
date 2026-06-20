@@ -1,0 +1,10 @@
+pyproject.toml
+src/vimi_search/__init__.py
+src/vimi_search/cli.py
+src/vimi_search/config.py
+src/vimi_search/indexer.py
+src/vimi_search/query.py
+src/vimi_search.egg-info/PKG-INFO
+src/vimi_search.egg-info/SOURCES.txt
+src/vimi_search.egg-info/dependency_links.txt
+src/vimi_search.egg-info/top_level.txt
